@@ -2,6 +2,59 @@
   "publications": [
     {
       "year": 2026,
+      "title": "StreamDLM: Streaming Video Understanding with Diffusion Large Language Model",
+      "projectUrl": "https://arxiv.org/abs/2611.38688",
+      "thumbnail": "assets/images/publications/streamdlm.png",
+      "authors": [
+        {
+          "name": "Zifeng Wang",
+          "equalContribution": true
+        },
+        {
+          "name": "Jiangtao Wu",
+          "equalContribution": true
+        },
+        {
+          "name": "Junkun Chen"
+        },
+        {
+          "name": "Jiacong Fang",
+          "self": true
+        },
+        {
+          "name": "Jingyi Liu"
+        },
+        {
+          "name": "Haojie Zheng"
+        },
+        {
+          "name": "Kaiqi Liu",
+          "url": "https://liukqchoco.github.io/"
+        },
+        {
+          "name": "Peixuan Zhang"
+        },
+        {
+          "name": "Si Li"
+        },
+        {
+          "name": "Boxin Shi",
+          "url": "https://ci.idm.pku.edu.cn/"
+        },
+        {
+          "name": "Shuchen Weng",
+          "url": "https://shuchenweng.github.io/"
+        }
+      ],
+      "venue": "arXiv preprint arXiv:2611.38688, 2026",
+      "bibtex": "@article{wang2026streamdlm,\n  title   = {StreamDLM: Streaming Video Understanding with Diffusion Large Language Model},\n  author  = {Wang, Zifeng and Wu, Jiangtao and Chen, Junkun and Fang, Jiacong and Liu, Jingyi and Zheng, Haojie and Liu, Kaiqi and Zhang, Peixuan and Li, Si and Shi, Boxin and Weng, Shuchen},\n  journal = {arXiv preprint arXiv:2611.38688},\n  year    = {2026}\n}",
+      "links": {
+        "Paper": "https://arxiv.org/pdf/2611.38688",
+        "arXiv": "https://arxiv.org/abs/2611.38688"
+      }
+    },
+    {
+      "year": 2026,
       "title": "StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation",
       "projectUrl": "https://liukqchoco.github.io/StreamAVBench/",
       "thumbnail": "assets/images/publications/streamavbench.png",

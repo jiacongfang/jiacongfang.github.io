@@ -1,6 +1,57 @@
 {
   "publications": [
     {
+      "year": 2027,
+      "title": "StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation",
+      "projectUrl": "https://liukqchoco.github.io/StreamAVBench/",
+      "thumbnail": "assets/images/publications/streamavbench.png",
+      "authors": [
+        {
+          "name": "Kaiqi Liu",
+          "url": "https://liukqchoco.github.io/"
+        },
+        {
+          "name": "Haoxuan Zeng"
+        },
+        {
+          "name": "Jingqi Liu"
+        },
+        {
+          "name": "Jiacong Fang",
+          "self": true
+        },
+        {
+          "name": "Ziqi Cai"
+        },
+        {
+          "name": "Yunyao Mao"
+        },
+        {
+          "name": "Henglin Liu"
+        },
+        {
+          "name": "Yu Sheng"
+        },
+        {
+          "name": "Shuchen Weng",
+          "url": "https://shuchenweng.github.io/"
+        },
+        {
+          "name": "Boxin Shi",
+          "url": "https://ci.idm.pku.edu.cn/"
+        }
+      ],
+      "venue": "In International Conference on Learning Representations (ICLR), 2027.",
+      "bibtex": "@inproceedings{liu2027streamav,\n  title     = {StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation},\n  author    = {Liu, Kaiqi and Zeng, Haoxuan and Liu, Jingqi and Fang, Jiacong and Cai, Ziqi and Mao, Yunyao and Liu, Henglin and Sheng, Yu and Weng, Shuchen and Shi, Boxin},\n  booktitle = {International Conference on Learning Representations},\n  year      = {2027}\n}",
+      "links": {
+        "Website": "https://liukqchoco.github.io/StreamAVBench/",
+        "Paper": "https://arxiv.org/pdf/2608.26336",
+        "Code": "https://github.com/liukqchoco/StreamAVBench-Code",
+        "Leaderboard": "https://huggingface.co/spaces/StreamAVBench/Leaderboard",
+        "Dataset": "https://huggingface.co/datasets/StreamAVBench/StreamAVBench"
+      }
+    },
+    {
       "year": 2026,
       "title": "StreamDLM: Streaming Video Understanding with Diffusion Large Language Model",
       "projectUrl": "https://arxiv.org/abs/2611.38688",
@@ -51,56 +102,6 @@
       "links": {
         "Paper": "https://arxiv.org/pdf/2611.38688",
         "arXiv": "https://arxiv.org/abs/2611.38688"
-      }
-    },
-    {
-      "year": 2026,
-      "title": "StreamAV-Bench: A Comprehensive Benchmark for Streaming Audio-Video Generation",
-      "projectUrl": "https://liukqchoco.github.io/StreamAVBench/",
-      "thumbnail": "assets/images/publications/streamavbench.png",
-      "authors": [
-        {
-          "name": "Kaiqi Liu",
-          "url": "https://liukqchoco.github.io/"
-        },
-        {
-          "name": "Haoxuan Zeng"
-        },
-        {
-          "name": "Jingqi Liu"
-        },
-        {
-          "name": "Jiacong Fang",
-          "self": true
-        },
-        {
-          "name": "Ziqi Cai"
-        },
-        {
-          "name": "Yunyao Mao"
-        },
-        {
-          "name": "Henglin Liu"
-        },
-        {
-          "name": "Yu Sheng"
-        },
-        {
-          "name": "Shuchen Weng",
-          "url": "https://shuchenweng.github.io/"
-        },
-        {
-          "name": "Boxin Shi",
-          "url": "https://ci.idm.pku.edu.cn/"
-        }
-      ],
-      "venue": "arXiv preprint arXiv:2608.26336, 2026",
-      "links": {
-        "Website": "https://liukqchoco.github.io/StreamAVBench/",
-        "Paper": "https://arxiv.org/pdf/2608.26336",
-        "Code": "https://github.com/liukqchoco/StreamAVBench-Code",
-        "Leaderboard": "https://huggingface.co/spaces/StreamAVBench/Leaderboard",
-        "Dataset": "https://huggingface.co/datasets/StreamAVBench/StreamAVBench"
       }
     },
     {

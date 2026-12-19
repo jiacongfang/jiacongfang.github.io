@@ -54,7 +54,7 @@
     {
       "year": 2026,
       "title": "StreamDLM: Streaming Video Understanding with Diffusion Large Language Model",
-      "projectUrl": "https://arxiv.org/abs/2611.38688",
+      "projectUrl": "https://streamdlm.github.io/",
       "thumbnail": "assets/images/publications/streamdlm.png",
       "authors": [
         {
@@ -100,12 +100,13 @@
       "venue": "arXiv preprint arXiv:2611.38688, 2026",
       "bibtex": "@article{wang2026streamdlm,\n  title   = {StreamDLM: Streaming Video Understanding with Diffusion Large Language Model},\n  author  = {Wang, Zifeng and Wu, Jiangtao and Chen, Junkun and Fang, Jiacong and Liu, Jingyi and Zheng, Haojie and Liu, Kaiqi and Zhang, Peixuan and Li, Si and Shi, Boxin and Weng, Shuchen},\n  journal = {arXiv preprint arXiv:2611.38688},\n  year    = {2026}\n}",
       "links": {
-        "Paper": "https://arxiv.org/pdf/2611.38688",
-        "arXiv": "https://arxiv.org/abs/2611.38688"
+        "Project": "https://streamdlm.github.io/",
+        "Paper": "https://arxiv.org/pdf/2611.38688"
       }
     },
     {
       "year": 2026,
+      "highlighted": true,
       "title": "Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding",
       "projectUrl": "https://petal-pku.pages.dev/",
       "thumbnail": "assets/images/publications/petal-thumbnail.jpg",
@@ -148,6 +149,45 @@
       "bibtex": "@inproceedings{zhu2026photographic,\n  title     = {Enlightening Photographic Style Transfer with a Self-Supervised Photographic Embedding},\n  author    = {Zhu, Chengxuan and Fang, Jiacong and Weng, Shuchen and Lyu, Youwei and Tang, Jiajun and Fan, Qingnan and Xu, Chao and Shi, Boxin},\n  booktitle = {Proceedings of the European Conference on Computer Vision},\n  year      = {2026}\n}",
       "links": {
         "Paper": "https://link.springer.com/chapter/10.1007/978-3-032-37490-5_2"
+      }
+    },
+    {
+      "year": 2025,
+      "title": "Personalized Image Filter: Mastering Your Photographic Style",
+      "projectUrl": "https://pif.pages.dev/",
+      "thumbnail": "assets/images/publications/pif.jpg",
+      "authors": [
+        {
+          "name": "Chengxuan Zhu",
+          "url": "https://freebutuselesssoul.github.io/"
+        },
+        {
+          "name": "Shuchen Weng",
+          "url": "https://shuchenweng.github.io/"
+        },
+        {
+          "name": "Jiacong Fang",
+          "self": true
+        },
+        {
+          "name": "Peixuan Zhang"
+        },
+        {
+          "name": "Si Li"
+        },
+        {
+          "name": "Chao Xu"
+        },
+        {
+          "name": "Boxin Shi",
+          "url": "https://ci.idm.pku.edu.cn/"
+        }
+      ],
+      "venue": "arXiv preprint arXiv:2510.16791, 2025",
+      "bibtex": "@article{zhu2025pif,\n  title   = {Personalized Image Filter: Mastering Your Photographic Style},\n  author  = {Zhu, Chengxuan and Weng, Shuchen and Fang, Jiacong and Zhang, Peixuan and Li, Si and Xu, Chao and Shi, Boxin},\n  journal = {arXiv preprint arXiv:2510.16791},\n  year    = {2025}\n}",
+      "links": {
+        "Project": "https://pif.pages.dev/",
+        "Paper": "https://arxiv.org/pdf/2510.16791"
       }
     }
   ]
